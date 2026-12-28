@@ -68,7 +68,7 @@ export default async () => {
       const estado = (k.estado || "").toLowerCase();
       if (!(estado === "aprobada" || (borradores && estado === "borrador"))) continue;
       if (!k.estacion || !k.titulo || !k.texto) continue;
-      curiosidades.push({ e: k.estacion.toLowerCase(), i: k.icono, t: k.titulo, x: k.texto, f: k.fuente,
+      curiosidades.push({ e: k.estacion.toLowerCase(), i: k.icono, t: k.titulo, x: k.texto, f: k.fuente, k: (k.tipo || "").toLowerCase().trim() || undefined,
         p: (k.perfiles || "").split(",").map((x) => x.trim()).filter(Boolean) });
     }
     return Response.json(

@@ -112,3 +112,12 @@ Agregando `?revisor=1` al enlace (o eligiendo "Revisar" en el armador del tabler
 Los comentarios quedan en la tabla `revisiones` de Neon y se ven en el tablero, en "Comentarios de revisión", con un botón "Copiar todo".
 
 Debajo del diploma hay una pregunta de opinión ("¿Qué te pareció?"); las respuestas se ven en el tablero, en "Opiniones al terminar".
+
+## Dos puertas: visita y formación
+
+- **Vengo de visita** (Primeros pasos, Recorrido completo, Consumidor final): juntando los sellos se obtiene un diploma de participación.
+- **Quiero formarme** (los roles del rubro): además de los sellos hay una evaluación final de hasta 15 preguntas de todas las estaciones, en el grado alcanzado. Se aprueba con 80% y recién ahí se entrega el certificado, que indica grado y porcentaje.
+
+## Fichas técnicas
+
+En la pestaña "Curiosidades", la columna `tipo` con el valor `ficha` convierte la fila en una ficha técnica: aparece primero en "Conocé", con la etiqueta "Ficha técnica". La columna `perfiles` define a quién se le muestra.
